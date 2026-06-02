@@ -1,0 +1,30 @@
+{
+    "carla": {
+        "host": "127.0.0.1",
+        "port": 2000,
+        "map": "Town01",
+        "resolution_width": 1280,
+        "resolution_height": 720,
+        "fullscreen": false
+    },
+    "ckas": {
+        "ip": "192.168.1.100",
+        "port": 4000,
+        "enabled": true
+    },
+    "joystick": {
+        "steer_idx": 0,
+        "throttle_idx": 1,
+        "brake_idx": 2,
+        "clutch_idx": 3,
+        "handbrake_btn": 4,
+        "reverse_btn": 5,
+        "steer_sensitivity": 1.0,
+        "sensitivity_increase_btn": 19,
+        "sensitivity_decrease_btn": 20
+    },
+    "trajectory": {
+        "csv_path": "trajectories/sample_trajectory.csv",
+        "enabled": true
+    }
+}
